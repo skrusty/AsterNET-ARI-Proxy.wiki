@@ -3,12 +3,18 @@ Proposal for ARI Proxy Control over REST (APCoR). APCoR is designed to allow rem
 
 ## Proposed Features
 ### Stasis Application Control
+One of the main functions of APCoR is to give a proxy controller the ability to control what applications a proxy is listening on. This gives the proxy controller the ability to change the proxy without manual config changes. 
+
+**Important**: Changes to the Application API are not stateful, and should be committed using the Config API when desired. 
+
 * Allow remote control of which Stasis applications the proxy is registered to
 * Allow listing of applications the proxy is connected to
 
 [[Read more|Applications-REST-API]]
 
 ### Monitor active dialogues
+Being able to monitor active dialogues is an important part of the proxy. Understanding what dialogues are open, and some basic statistics on those dialogues can help in administering a proxy.
+
 * Allow listing of active dialogues on the proxy
 * Allow termination of dialogue from the proxy
 
