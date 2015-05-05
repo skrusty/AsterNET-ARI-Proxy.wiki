@@ -29,6 +29,9 @@ It would also allow for the proxy controller to be used for manually reloading t
 * ? Allow ability to push changes back to config (e.g. registration of stasis applications)
 
 ### Proxy shutdown
+APCoR's gives control of the proxy process by allowing you to stop the process in one of two ways, terminate and terminate gracefully. Graceful termination allows the proxy to complete any existing dialogues without terminating active calls. This is useful when stopping an instance for upgrades, for example.
+
+**Important**: Terminate gracefully doesn't prevent new dialogues from landing in the proxy. Your call distribution system (sip router etc) should provide that functionality.
 * Allow termination of proxy (now and graceful)
 
 ## Implementation Guidelines 
