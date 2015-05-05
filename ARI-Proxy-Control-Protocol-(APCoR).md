@@ -15,6 +15,10 @@ Proposal for ARI Proxy Control over REST (APCoR). APCoR is designed to allow rem
 [[Read more|Dialogues-REST-API]]
 
 ### Config save/reload
+Controlling the configuration via APCoR's would allow the proxy controller to decide when stateful actions (adding or removing stasis applications) are committed back to the proxies configuration file. 
+
+It would also allow for the proxy controller to be used for manually reloading the saved config file, where it may have been modified manually, for example where a configuration management tool is used.
+
 * Allow config reload
 * ? Allow ability to push changes back to config (e.g. registration of stasis applications)
 
