@@ -6,7 +6,7 @@ AsterNET ARI Proxy is a proxy for Asterisk ARI over a Service Bus like RabbitMQ.
 You can read more about the proxy message specification at: https://github.com/nvisibleinc/go-ari-library/wiki/Message-Format
 
 ### Proxy Control Protocol
-Proposal for ARI Proxy Control over REST (APCoR). APCoR is designed to allow remote control of ARI Proxies, enabling features such as:
+Proposal for ARI Proxy Control over REST ([[APCoR|ARI Proxy Control Protocol (APCoR)]]). APCoR is designed to allow remote control of ARI Proxies, enabling features such as:
 * Stasis application subscription
 * Monitor active dialogues
 * Config save/reload
