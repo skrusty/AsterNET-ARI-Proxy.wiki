@@ -20,3 +20,11 @@ Deletes a subscription to a Stasis application on the proxy and removes the cont
 
 ### GET v1/applications/{name}/dialogues
 Gets a list of active dialogues for a specific application. To control a dialogue, see the Dialogue REST API
+
+## Application Models
+### Application
+Property         | Type     | Summary
+-----------------|----------|---------------|--------
+Name             | string   | Name of the Stasis Application
+Created          | datetime | The datetime the application was created
+DialogueCount    | int      | The number of active dialogues in this stasis application
