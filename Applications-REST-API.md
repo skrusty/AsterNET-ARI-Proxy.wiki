@@ -5,7 +5,7 @@ Method | Path                             | Return Model  | Summary
 GET    | v1/applications                  | Application[] | Lists active Stasis applications
 POST   | v1/applications/{name}           | void          | Subscribes the proxy to a new Stasis application
 DELETE | v1/applications/{name}           | void          | Disconnects an active Stasis application
-GET    | v1/applications/{name}/dialogues | Dialogue[]    | Returns a list of active dialogues for an application
+GET    | v1/applications/{name}/dialogues | [[Dialogue[]|Dialogues-REST-API#dialogue]]    | Returns a list of active dialogues for an application
 
 ### GET v1/applications
 Gets a list of the active Stasis applications registered on the proxy
