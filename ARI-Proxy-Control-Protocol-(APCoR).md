@@ -28,6 +28,8 @@ It would also allow for the proxy controller to be used for manually reloading t
 * Allow config reload
 * ? Allow ability to push changes back to config (e.g. registration of stasis applications)
 
+[[Read more|Config-REST-API]]
+
 ### Proxy shutdown
 APCoR's gives control of the proxy process by allowing you to stop the process in one of two ways, terminate and terminate gracefully. Graceful termination allows the proxy to complete any existing dialogues without terminating active calls. This is useful when stopping an instance for upgrades, for example.
 
