@@ -9,16 +9,9 @@ One of the main functions of APCoR is to give a proxy controller the ability to 
 
 * Allow remote control of which Stasis applications the proxy is registered to
 * Allow listing of applications the proxy is connected to
+* Allow control of dialogues for a given application
 
 [[Read more|Applications-REST-API]]
-
-### Monitor active dialogues
-Being able to monitor active dialogues is an important part of the proxy. Understanding what dialogues are open, and some basic statistics on those dialogues can help in administering a proxy.
-
-* Allow listing of active dialogues on the proxy
-* Allow termination of dialogue from the proxy
-
-[[Read more|Dialogues-REST-API]]
 
 ### Config save/reload
 Controlling the configuration via APCoR's would allow the proxy controller to decide when stateful actions (adding or removing stasis applications) are committed back to the proxies configuration file. 
